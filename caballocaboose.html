@@ -1,2 +1,90 @@
-<script>location.replace("/caballocaboose.html")</script>
-<meta http-equiv="refresh" content="0; url=/caballocaboose.html">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caballo Caboose</title>
+<meta name="description" content="Classically trained natural language float design and stylistic critique through custom coachworks.">
+<style>
+  :root {
+    --ink: #0b0908;
+    --ink-2: #13100d;
+    --bone: #f1ebe0;
+    --dim: #8c8274;
+    --hair: rgba(201, 176, 128, .38);   /* warm hairline */
+    --gilt: #c9b080;
+    --serif: "Didot", "Bodoni 72", "Bodoni MT", "Playfair Display", "Libre Bodoni", Georgia, serif;
+    --label: "Didot", "Bodoni 72", Georgia, serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    background: var(--ink);
+    color: var(--bone);
+    font-family: var(--serif);
+    -webkit-font-smoothing: antialiased;
+    overflow: hidden;
+  }
+
+  /* ---------- the horizontal track ---------- */
+  .track {
+    display: flex;
+    height: 100vh;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+  }
+  .track::-webkit-scrollbar { display: none; }
+  .panel {
+    flex: 0 0 100vw;
+    height: 100vh;
+    scroll-snap-align: start;
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* fixed chrome: monogram, counter, progress hairline */
+  .mark {
+    position: fixed; top: 5vh; left: 5vw; z-index: 5;
+    font-size: .72rem; letter-spacing: .6em; text-transform: uppercase;
+    color: var(--bone); opacity: .8;
+  }
+  .count {
+    position: fixed; top: 5vh; right: 5vw; z-index: 5;
+    font-size: .72rem; letter-spacing: .4em; color: var(--dim);
+    font-variant-numeric: lining-nums;
+  }
+  .progress {
+    position: fixed; left: 5vw; right: 5vw; bottom: 5vh; z-index: 5;
+    height: 1px; background: rgba(241,235,224,.08);
+  }
+  .progress i {
+    display: block; height: 1px; width: 0; background: var(--gilt);
+    transition: width .8s cubic-bezier(.2,.7,.1,1);
+  }
+  .hint {
+    position: fixed; right: 5vw; bottom: calc(5vh + 1.4rem); z-index: 5;
+    font-size: .66rem; letter-spacing: .5em; text-transform: uppercase; color: var(--dim);
+  }
+
+  /* ---------- panel I: the name ---------- */
+  .hero .frame, .hero .frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .hero .frame { background: radial-gradient(ellipse at 70% 40%, #1d1813 0%, var(--ink) 70%); }
+  .hero .veil { position: absolute; inset: 0;
+    background: linear-gradient(90deg, rgba(11,9,8,.94) 0%, rgba(11,9,8,.55) 45%, rgba(11,9,8,.1) 100%); }
+  .hero .words {
+    position: absolute; left: 5vw; bottom: 14vh; max-width: 60vw;
+  }
+  .rule { width: 6rem; height: 1px; background: var(--hair); margin: 0 0 4vh; }
+  h1 {
+    font-weight: 400;
+    font-size: clamp(4rem, 12vw, 13rem);
+    line-height: .86;
+    letter-spacing: -.015em;
+  }
+  h1 em { font-style: italic; color: var(--gilt); font-weight: 400; }
+  .tagline {
+    margin-top: 5vh; max-width: 30rem;
+    font-size: clamp
